@@ -1,17 +1,37 @@
-# Software Requirements Specification
+# Table of Contents <!-- omit in toc -->
 
-## Introduction and Goals
+- [1. Introduction and Goals](#1-introduction-and-goals)
+  - [1.1. Vision](#11-vision)
+  - [1.2. Goals](#12-goals)
+- [2. Stakeholders](#2-stakeholders)
+- [3. Architecture Constraints](#3-architecture-constraints)
+- [4. System Scope and Context](#4-system-scope-and-context)
+- [5. Business Context](#5-business-context)
+  - [5.1. Actors](#51-actors)
+  - [5.2. Use Case Description](#52-use-case-description)
+  - [5.3. Possible Activity Diagram for the Nursing Use-Case](#53-possible-activity-diagram-for-the-nursing-use-case)
+- [6. Solution Strategy](#6-solution-strategy)
+  - [6.1. Roadmap](#61-roadmap)
+- [7. Building Block View](#7-building-block-view)
+- [8. Approach for v0.1](#8-approach-for-v01)
+  - [8.1. Tasks](#81-tasks)
+  - [8.2. Hardware Requirements](#82-hardware-requirements)
+  - [8.3. Hardware](#83-hardware)
+  - [8.4. Prototype hardware v0.1](#84-prototype-hardware-v01)
+- [9. Glossary](#9-glossary)
 
-### Vision
+# 1. Introduction and Goals
+
+## 1.1. Vision
 
 Almost everybody has them at home, inside, outside, on the balcony or in the staircase. Sometimes they have a fulfilling life but most often they die a nasty death because their owner forgot to look after them. Plants.
 What if there’s a somebody over watching, give them the perfect nutrition without unnecessary wasting resources, maximizing the growth and their happiness? If you haven’t already one, MyGreenThumb will take care of your plants, pour them when needed, inform you, when something is going wrong.
 
-### Goals
+## 1.2. Goals
 
 MyGreenThumb should be a learning project for everyone interested. It should include at least an embedded device, an IoT service and a front end. Therefore, there are several different aspects which are or can be included like RE, embedded C/C++, IoT, DB management, UX, JavaScript/.., Unit Testing, CI/CD, Cyber Security. With these aspects the project could be part of different CoP like IoT, DevOps, Cyber Security, UX, perhaps even Data Science.
 
-## Stakeholders
+# 2. Stakeholders
 
 | Name          | Role               | Expectations           |
 | :------------ | :----------------- | :--------------------- |
@@ -22,11 +42,11 @@ MyGreenThumb should be a learning project for everyone interested. It should inc
 | Developer     | Frutiger Daniel    |                        |
 | Expert        | Vaquero Oscar      | Azure IoT              |
 
-## Architecture Constraints
+# 3. Architecture Constraints
 
 ERNI has chosen and licensed the Microsoft cloud-computing-platform Azure for further development projects. Therefore, Azure IoT must be used in this project.
 
-## System Scope and Context
+# 4. System Scope and Context
 
 The System interacts with several actors and other Systems/Services. It must provide an interface to each of them.
 
@@ -44,13 +64,13 @@ The following table gives a general overview of the systems needed interfaces.
 | Azure IoT Service | MyGreenThumb      | The System must be able to read and to get notifications from the Azure cloud. |
 | Weather Service   | MyGreenThumb      | The System can receive weather data from a service.                            |
 
-## Business Context
+# 5. Business Context
 
 The System contains different Use Cases on the top level corresponding to several actors known form the System Scope and Context. The Azure IoT Service is represented by the Database actor and the Weather Service is an actor as well.
 
 ![Business Context Use Case](images/system-scope-context.png)
 
-### Actors
+## 5.1. Actors
 
 - Plant: The actual plant which the system is looking for
 - User: The owner of the plant
@@ -58,43 +78,43 @@ The System contains different Use Cases on the top level corresponding to severa
 - Database: Place where the systems stores its data. Is not part of the system
 - Weather Service: Service which provides actual weather data
 
-### Use Case Description
+## 5.2. Use Case Description
 
-#### Nursing
+### 5.2.1. Nursing
 
 It is the business use case. The main target of the system should be the nursing of the plant. The Plant interacts bidirectional with this use case. To nurse a plant with the system a one-time *Setup* is required. Gathered data from the plant will be handed over to the *Database*. Data like configuration data can be read as well from the database. Weather data can be read from a *Weather Service* and used to improve the nursing behavior.
 
-#### Plant Monitoring
+### 5.2.2. Plant Monitoring
 
 The *User* can see the actual health state of the plant. The required data will be provided form the *Database*.
 
-#### Configure Nursing
+### 5.2.3. Configure Nursing
 
 The *User* can configure the nursing directly or he can load standard plant profiles. The changes in the plants configuration is stored in the *Database*.
 
-#### Notify For Required Action
+### 5.2.4. Notify For Required Action
 
 The system notifies the *User* about urgent issues which endangers the plant. Notifications are based on the data in the *Database*. The notification could be configurable as well.
 
-#### Manage Users / Manage Plant Profiles
+### 5.2.5. Manage Users / Manage Plant Profiles
 
 The *Admin* can add, modify or delete users or plant profiles stored on the *Database*.
 
-### Possible Activity Diagram for the Nursing Use-Case
+## 5.3. Possible Activity Diagram for the Nursing Use-Case
 
 ![Activity diagram for the nursing use case](images/activity-diagram-nursing.png)
 
-## Solution Strategy
+# 6. Solution Strategy
 
 The Project should be released step by step in an agile manner. Beside the setup of the documentation platform, development process, repositories there should be these first product versions.
 
 ![Business-context versions](images/business-context.png)
 
-### Roadmap
+## 6.1. Roadmap
 
 ![Approach for the v0.1 to v0.4](images/roadmap-v0.1-v0.4.png)
 
-## Building Block View
+# 7. Building Block View
 
 The building block view shows the static decomposition of the system into building blocks (modules, components, subsystems, classes, interfaces, packages, libraries, frameworks, layers, functions, operations, data structures, …) as well as their dependencies (relationships, associations).
 
@@ -104,11 +124,11 @@ The building block view shows the static decomposition of the system into buildi
 
 ![System Scope and Context](images/system-scope-context-level-2.png) 
 
-## Approach for v0.1
+# 8. Approach for v0.1
 
 ![Approach for the v0.1 to v0.4](images/approach-v0.1-v0.4.png)
 
-### Tasks
+## 8.1. Tasks
 
 | Name                                                   | Description                                                                                                                                                                                                                          | Time/PD | Role               |
 | :----------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------ | :----------------- |
@@ -126,7 +146,7 @@ The building block view shows the static decomposition of the system into buildi
 | Implementation                                         | Status LEDs / Get soil moisture sensor data / Switch valve on and off / Regulator / Config-Management                                                                                                                                | 3.0     | Developer          |
 | Sum of Person Days:                                    |                                                                                                                                                                                                                                      | 15.75   |
 
-### Hardware Requirements
+## 8.2. Hardware Requirements
 
 | Name                              | Description                                                           |
 | :-------------------------------- | :-------------------------------------------------------------------- |
@@ -142,13 +162,13 @@ The building block view shows the static decomposition of the system into buildi
 | PlatformIO                        | The chosen platform must be supported by PlatformIO                   |
 | freeRTOS                          | The platform must be able to run a freeRTOS                           |
 
-### Hardware
+## 8.3. Hardware
 
 The following component diagram shows which components the hardware must contain.
 
 ![Hardware v0.1 component diagram](images/hardware-v0.1-component-diagram.png)
 
-### Prototype hardware v0.1
+## 8.4. Prototype hardware v0.1
 
 The prototype consists out of five parts. A controller board with a wifi module connected to a battery. 
 A sensor to measure the soil moisture and an actor to control the water stream. A plastic bottle without bottom serves as water container.
@@ -156,7 +176,7 @@ Perhaps an additional boost converter is needed to provide the voltage for the w
 
 ![Visualization of how the hardware prototype v0.1 could look like](images/hardware-prototype-v0.1.png)
 
-#### Soil moisture Sensor
+### 8.4.1. Soil moisture Sensor
 
 There are two types of soil moisture sensors in the low cost sector, a resistive and a capacitive. One measures the electrical conductivity of the soil and the other the change in capacitance that’s associated with dielectric permittivity.
 The capacitive sensors have one big advantage. The probe for measuring a magnetic field don’t need direct contact to the soil like the resistive probe and is therefore corrosion-free.
@@ -167,11 +187,11 @@ Requirements: Durability, Power Supply 3.3V/5V, Measurement accuracy,
 
 Infos: https://www.ictinternational.com/casestudies/which-soil-moisture-sensor-should-i-choose-2/
 
-#### Water Valve
+### 8.4.2. Water Valve
 
 Requirements: Durability, Power Supply 3.3V/5V, Form-facture, Normally-Closed
 
-## Glossary
+# 9. Glossary
 
 | Term | Definition | Link |
 | :--- | :--------- | :--- |
