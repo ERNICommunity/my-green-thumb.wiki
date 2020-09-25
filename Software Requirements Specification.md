@@ -87,6 +87,7 @@ It is the business use case. The main target of the system should be the nursing
 ### 5.2.2. Plant Monitoring
 
 The *User* can see the actual health state of the plant. The required data will be provided form the *Database*.
+Definition of "state"
 
 ### 5.2.3. Configure Nursing
 
