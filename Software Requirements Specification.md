@@ -10,6 +10,7 @@
   - [5.1. Actors](#51-actors)
   - [5.2. Use Case Description](#52-use-case-description)
   - [5.3. Possible Activity Diagram for the Nursing Use-Case](#53-possible-activity-diagram-for-the-nursing-use-case)
+  - [5.4. Requirements based on Use Cases](#54-requirements-based-on-use-cases)
 - [6. Solution Strategy](#6-solution-strategy)
   - [6.1. Roadmap](#61-roadmap)
 - [7. Building Block View](#7-building-block-view)
@@ -38,7 +39,7 @@ MyGreenThumb should be a learning project for everyone interested. It should inc
 | Product Owner | Rey Philipp        |                        |
 | Developer     | Freudiger Raphael  | Focus: SW-Architecture |
 | Developer     | Niklaus Dieter     | Focus: HW-Development  |
-| Developer     | Stanley HO Tak Lam | Focus: RE-Engineering  |
+| Developer     | Stanley Ho Tak Lam | Focus: RE-Engineering  |
 | Developer     | Frutiger Daniel    |                        |
 | Expert        | Vaquero Oscar      | Azure IoT              |
 
@@ -104,6 +105,24 @@ The *Admin* can add, modify or delete users or plant profiles stored on the *Dat
 ## 5.3. Possible Activity Diagram for the Nursing Use-Case
 
 ![Activity diagram for the nursing use case](images/activity-diagram-nursing.png)
+
+## 5.4. Requirements based on Use Cases
+
+| Use Case                                    | Req ID   | Description                                                                    |
+| :------------------------------------------ | :------- | :----------------------------------------------------------------------------- |
+| 5.2.1. Nursing                              | 5.2.1.R1 | The System must be able to water the plant.                                    |
+|                                             |          | The System must be able to measure the soil moisture                           |
+| 5.2.2. Plant Monitoring                     |          | The System must provide a GUI for interactions with the User                   |
+|                                             |          |
+| 5.2.3. Configure Nursing                    |          | The System must be able store data in the Azure cloud.                         |
+|                                             |          | The System must be able to read and to get notifications from the Azure cloud. |
+| 5.2.4. Notify For Required Action           |          | The System can receive weather data from a service.                            |
+|                                             |          |                                                                                |
+| 5.2.5. Manage Users / Manage Plant Profiles |          |                                                                                |
+|                                             |          |                                                                                |
+|                                             |          |                                                                                |
+|                                             |          |                                                                                |
+
 
 # 6. Solution Strategy
 
