@@ -108,20 +108,31 @@ The *Admin* can add, modify or delete users or plant profiles stored on the *Dat
 
 ## 5.4. Requirements based on Use Cases
 
-| Use Case                                    | Req ID   | Description                                                                    |
-| :------------------------------------------ | :------- | :----------------------------------------------------------------------------- |
-| 5.2.1. Nursing                              | 5.2.1.R1 | The System must be able to water the plant.                                    |
-|                                             |          | The System must be able to measure the soil moisture                           |
-| 5.2.2. Plant Monitoring                     |          | The System must provide a GUI for interactions with the User                   |
-|                                             |          |
-| 5.2.3. Configure Nursing                    |          | The System must be able store data in the Azure cloud.                         |
-|                                             |          | The System must be able to read and to get notifications from the Azure cloud. |
-| 5.2.4. Notify For Required Action           |          | The System can receive weather data from a service.                            |
-|                                             |          |                                                                                |
-| 5.2.5. Manage Users / Manage Plant Profiles |          |                                                                                |
-|                                             |          |                                                                                |
-|                                             |          |                                                                                |
-|                                             |          |                                                                                |
+| Use Case                                    | Req ID   | Description                                                                                          | Version |
+| :------------------------------------------ | :------- | :--------------------------------------------------------------------------------------------------- | :------ |
+| 5.2.1. Nursing                              | 5.2.1.R1 | The System must be able to water the plant when the soil moisture is falling under a certain level.  |         |
+|                                             | 5.2.1.R2 | The System must be able to add nutrients to the plant                                                |         |
+|                                             | 5.2.1.R3 |                                                                                                      |         |
+|                                             |          |                                                                                                      |         |
+| 5.2.2. Plant Monitoring                     | 5.2.2.R1 | The System must be able to monitor incidence of light                                                |         |
+|                                             | 5.2.2.R2 | The System must be able to monitor the health of the plant (insect infestation, spoiled leaves etc.) |         |
+|                                             | 5.2.2.R3 | The System must be able to monitor the room temperature                                              |         |
+|                                             | 5.2.2.R4 | The System must be able to monitor soil moisture                                                     |         |
+|                                             |          |                                                                                                      |         |
+| 5.2.3. Configure Nursing                    | 5.2.3.R1 | The System must provide a GUI for interactions with the User                                         |         |
+|                                             | 5.2.3.R2 | The User can configure a manual intervall to water the plant                                         |         |
+|                                             | 5.2.3.R3 | The user can manually configure the amount of water given to the plant                               |         |
+|                                             | 5.2.3.R4 | The user can configure one or multiple fixed time to water the plant                                 |         |
+|                                             |          |                                                                                                      |         |
+| 5.2.4. Notify For Required Action           | 5.2.4.R1 | The System can receive weather data from a service.                                                  |         |
+|                                             | 5.2.4.R2 | The System must be able to read and to get notifications from the Azure cloud.                       |         |
+|                                             | 5.2.4.R3 | The system must be able to perceive plant information from a database                                |         |
+|                                             | 5.2.4.R4 | The System must be able to notify when the water tank is bellow a certain level                      |         |
+|                                             |          |                                                                                                      |         |
+| 5.2.5. Manage Users / Manage Plant Profiles | 5.2.5.R1 | The System must be able store data in the Azure cloud.                                               |         |
+|                                             |          |                                                                                                      |         |
+|                                             |          |                                                                                                      |         |
+|                                             |          |                                                                                                      |         |
 
 
 # 6. Solution Strategy
