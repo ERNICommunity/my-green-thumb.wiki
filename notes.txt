@@ -1,0 +1,31 @@
+OpenOCD
+
+Get OpenOCD for your OS here: https://github.com/xpack-dev-tools/openocd-xpack/releases
+run OpenOCD from command line: openocd -f ..\scripts\board\stm32l4discovery.cfg
+
+
+# 2. Stakeholders
+
+| Name          | Role               | Expectations           |
+| :------------ | :----------------- | :--------------------- |
+| Product Owner | Rey Philipp        |                        |
+| Developer     | Freudiger Raphael  | Focus: SW-Architecture |
+| Developer     | Niklaus Dieter     | Focus: HW-Development  |
+| Developer     | Stanley Ho Tak Lam | Focus: RE-Engineering  |
+| Developer     | Frutiger Daniel    |                        |
+| Expert        | Vaquero Oscar      | Azure IoT              |
+
+### 8.4.1. Soil moisture Sensor
+
+There are two types of soil moisture sensors in the low cost sector, a resistive and a capacitive. One measures the electrical conductivity of the soil and the other the change in capacitance that’s associated with dielectric permittivity.  
+The capacitive sensors have one big advantage. The probe for measuring a magnetic field don’t need direct contact to the soil like the resistive probe and is therefore corrosion-free.
+
+With other, more expensive and better technologies for measuring the soil moisture: Standing wave, and Time Domain Reflectometry (TDR) measure the dielectric constant of the soil whereas the neutron probe measures the hydrogen content of soils.  
+
+Requirements: Durability, Power Supply 3.3V/5V, Measurement accuracy,
+
+Infos: https://www.ictinternational.com/casestudies/which-soil-moisture-sensor-should-i-choose-2/
+
+### 8.4.2. Water Valve
+
+Requirements: Durability, Power Supply 3.3V/5V, Form-facture, Normally-Closed
