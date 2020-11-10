@@ -1,5 +1,3 @@
-# B-L475E-IOT01A Eval-Board
-
 ## Useful Documents
 
 - [Product Brief B-L475E-IOT01A](https://www.st.com/resource/en/data_brief/b-l475e-iot01a.pdf)
