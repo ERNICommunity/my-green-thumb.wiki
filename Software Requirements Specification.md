@@ -33,7 +33,7 @@ MyGreenThumb should be a learning project for everyone interested. It should inc
 
 # 2. Architecture Constraints
 
-ERNI has chosen and licensed the Microsoft cloud-computing-platform Azure for further development projects. Therefore, Azure IoT must be used in this project.
+The Microsoft cloud-computing-platform Azure must be used in this project.
 
 # 3. System Scope and Context
 
